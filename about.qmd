@@ -4,3 +4,8 @@ title: "About"
 
 About me
 
+```{r}
+
+runif(10)
+```
+
