@@ -2,15 +2,17 @@
 title: "Projects"
 ---
 
-## Project 1
+## Stats 101C Final Project
 
-```{r}
+This is a final group project for another class that I worked on this quarter. In our Kaggle competition we predicted the probability that an aluminum cold-rolled sheet passes an extreme durability test.
 
-runif(10)
-```
+- [GitHub Repository](https://github.com/yuevelynisaka/stats-101c-final)  
+- [Full Report (PDF)](s101creport.pdf)  
+- [Slides (PDF)](s101cslides.pdf)
 
+## Econ 144 Project
 
-### Subheading 1.1
+This is a project I worked on for the Econometrics class last year. I analysed the monthly SNAP (Supplemental Nutrition Assistance Program)
+Benefit Recipients in New York using FRED data.
 
-
-## Heading 1
+- [Full Report (PDF)](e144.pdf)  
