@@ -136,9 +136,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
   </div>
   <div class="about-contents"><main class="content" id="quarto-document-content">
-<p><a href="140resume.pdf" download="140resume.pdf">Download my CV</a> <!-- <a href="140resume.pdf" download="140resume.pdf" class="btn btn-primary"> --> <!--   Download My CV --> <!-- </a> --> (Please note this is a slightly redacted version)</p>
+<section id="about" class="level2">
+<h2 data-anchor-id="about">About</h2>
+<p>I am an undergraduate student at UCLA studying Statistics and Economics. My interests are in the applications of statistical modelling in finance. After graduation, I will be taking up an offer as an Investment Banking Analyst in Tokyo.</p>
+</section>
+<section id="education" class="level2">
+<h2 data-anchor-id="education">Education</h2>
+<p>University of California, Los Angeles</p>
+<p>B.S. Statistics &amp; Data Science | B.A. Economics | Minor, Art History</p>
+<p><a href="140resume.pdf" download="140resume.pdf">Download my CV</a> <!-- <a href="140resume.pdf" download="140resume.pdf" class="btn btn-primary"> --> <!--   Download My CV --> <!-- </a> --></p>
+<p>(Please note this is a slightly redacted version)</p>
 
 
+</section>
 </main></div>
 </div>
  <!-- /main -->
@@ -227,7 +237,7 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
   }
     var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
     var mailtoRegex = new RegExp(/^mailto:/);
-      var filterRegex = new RegExp("https:\/\/evelyn-i-stats140\.netlify\.app");
+      var filterRegex = new RegExp('/' + window.location.host + '/');
     var isInternal = (href) => {
         return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
     }

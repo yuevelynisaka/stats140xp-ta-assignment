@@ -17,6 +17,16 @@ about:
 toc: false
 ---
 
+## About
+
+I am an undergraduate student at UCLA studying Statistics and Economics. My interests are in the applications of statistical modelling in finance. After graduation, I will be taking up an offer as an Investment Banking Analyst in Tokyo.
+
+## Education
+
+University of California, Los Angeles
+
+B.S. Statistics & Data Science | B.A. Economics | Minor, Art History 
+
 [Download my CV](140resume.pdf){download="140resume.pdf"}
 <!-- <a href="140resume.pdf" download="140resume.pdf" class="btn btn-primary"> -->
 <!--   Download My CV -->
