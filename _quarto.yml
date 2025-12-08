@@ -2,18 +2,19 @@ project:
   type: website
 
 website:
-  title: "ta assignment"
+  title: "Evelyn I (stats140 ta assignment)"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - projects.qmd
 
 format:
   html:
     theme: cosmo
     css: styles.css
     toc: true
-
-
+    
+execute: 
+  freeze: auto
 

@@ -1,0 +1,15 @@
+{
+  "hash": "23cd40db2f2594c70372700d0c3333b8",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"About\"\n---\n\n\n\n## Heading 1\n\n\n\n::: {.cell}\n\n```{.r .cell-code}\nrunif(10)\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n [1] 0.95981172 0.24902178 0.41870635 0.05911824 0.77516062 0.65604650\n [7] 0.49029444 0.04462456 0.08618041 0.95550926\n```\n\n\n:::\n:::\n\n\n\n\n### Subheading 1.1\n\n\n## Heading 1\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}

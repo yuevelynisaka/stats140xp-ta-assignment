@@ -1,16 +1,30 @@
 [
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "ta assignment",
+    "title": "Evelyn Isaka",
     "section": "",
-    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites.\n\n1 + 1\n\n[1] 2"
+    "text": "Download my CV    (Please note this is a slightly redacted version)"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "runif(10)\n\n [1] 0.9167336 0.7115686 0.1247496 0.5814215 0.7205889 0.9104093 0.2996447\n [8] 0.4223405 0.9834107 0.4450304"
+  },
+  {
+    "objectID": "projects.html#project-1",
+    "href": "projects.html#project-1",
+    "title": "Projects",
+    "section": "",
+    "text": "runif(10)\n\n [1] 0.9167336 0.7115686 0.1247496 0.5814215 0.7205889 0.9104093 0.2996447\n [8] 0.4223405 0.9834107 0.4450304"
+  },
+  {
+    "objectID": "projects.html#heading-1",
+    "href": "projects.html#heading-1",
+    "title": "Projects",
+    "section": "Heading 1",
+    "text": "Heading 1"
   }
 ]

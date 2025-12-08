@@ -1,4 +1,25 @@
 ---
-title: "ta assignment"
+title: "Evelyn Isaka"
+subtitle: "(stats 140 ta assignment)"
+about: 
+  template: trestles
+  image: IMG_0895.JPG
+  links: 
+    - icon: github
+      text: github
+      href: https://github.com/yuevelynisaka/
+    - icon: linkedin
+      text: linkedin
+      href: https://www.linkedin.com/in/yuevelynisaka/
+    - icon: envelope
+      text: email
+      url: "mailto:yuevelynisaka@g.ucla.edu"
+toc: false
 ---
 
+[Download my CV](140resume.pdf){download="140resume.pdf"}
+<!-- <a href="140resume.pdf" download="140resume.pdf" class="btn btn-primary"> -->
+<!--   Download My CV -->
+<!-- </a> -->
+
+(Please note this is a slightly redacted version)
